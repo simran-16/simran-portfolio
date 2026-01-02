@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="assets/images/avatar-3.png" alt="Simran Devkumar" width="80">
+
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Simran Devkumar">Simran Devkumar</h1>
+
+          <p class="title">BTech Computer Science Engineering Student</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <li class="contact-item">
+
+  <div class="icon-box">
+    <ion-icon name="phone-portrait-outline"></ion-icon>
+  </div>
+
+  <div class="contact-info">
+    <p class="contact-title">Phone</p>
+    <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
+  </div>
+
+</li>
+
+          </li>
+
+          
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
+            </div>
+
+          </li>
+
+          
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>India</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+  <li class="social-item">
+    <a href="https://www.linkedin.com/in/simran-devkumar-aa01b33a1/" 
+       class="social-link" target="_blank">
+      <ion-icon name="logo-linkedin"></ion-icon>
+    </a>
+  </li>
+
+  <li class="social-item">
+    <a href="https://github.com/simran-16" 
+       class="social-link" target="_blank">
+      <ion-icon name="logo-github"></ion-icon>
+    </a>
+  </li>
+
+</ul>
+
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <ul class="navbar-list">
+
+  <li class="navbar-item">
+    <button class="navbar-link active" data-nav-link>About</button>
+  </li>
+
+  
+
+</ul>
+
+
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I am a BTech Computer Science Engineering student with a strong interest in front-end development.
+            I enjoy building clean, responsive, and user-friendly web interfaces.
+          </p>
+
+          <p>
+            I am currently focused on strengthening my fundamentals in HTML, CSS, Java, and GitHub,
+            and applying them through hands-on projects.
+          </p>
+        </section>
+
+        <!-- EDUCATION -->
+<section class="education">
+
+  <h3 class="h3 article-title">Education</h3>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <h4 class="h4">Manipal University Jaipur</h4>
+      <span>B.Tech – Computer Science Engineering (2024 – 2028)</span>
+      <p class="timeline-text">
+        CGPA: 8.51<br>
+        Dean’s List – First Semester
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h4 class="h4">Evergreen Public School</h4>
+      <span>Class XII – CBSE (2024)</span>
+      <p class="timeline-text">
+        Percentage: 86.5%
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h4 class="h4">Apeejay School, Noida</h4>
+      <span>Class X – CBSE (2022)</span>
+      <p class="timeline-text">
+        Percentage: 93.8%
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact">
+
+  <h3 class="h3 article-title">Contact</h3>
+
+  <ul class="contacts-list">
+
+    <li class="contact-item">
+      <div class="icon-box">
+        <ion-icon name="mail-outline"></ion-icon>
+      </div>
+      <div class="contact-info">
+        <p class="contact-title">Email</p>
+        <a href="mailto:simrandevkumar@gmail.com" class="contact-link">
+          simrandevkumar@gmail.com
+        </a>
+      </div>
+    </li>
+
+    <li class="contact-item">
+      <div class="icon-box">
+        <ion-icon name="logo-linkedin"></ion-icon>
+      </div>
+      <div class="contact-info">
+        <p class="contact-title">LinkedIn</p>
+        <a href="https://www.linkedin.com/in/simran-devkumar-aa01b33a1/" 
+           target="_blank" class="contact-link">
+          linkedin.com/in/simran-devkumar
+        </a>
+      </div>
+    </li>
+
+    <li class="contact-item">
+      <div class="icon-box">
+        <ion-icon name="location-outline"></ion-icon>
+      </div>
+      <div class="contact-info">
+        <p class="contact-title">Location</p>
+        <address>India</address>
+      </div>
+    </li>
+
+  </ul>
+
+</section>
+
+
+        
+        
+        
+
+</article>
+
+
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+  <h3 class="h3 service-title">What I'm Doing</h3>
+
+  <ul class="service-list">
+
+    <li class="service-item">
+      <div class="service-icon-box">
+        <ion-icon name="code-slash-outline"></ion-icon>
+      </div>
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Front-End Development</h4>
+        <p class="service-item-text">
+          Building responsive and clean web pages using HTML, CSS, and basic JavaScript.
+        </p>
+      </div>
+    </li>
+
+    <li class="service-item">
+      <div class="service-icon-box">
+        <ion-icon name="terminal-outline"></ion-icon>
+      </div>
+      <div class="service-content-box">
+        <h4 class="h4 service-item-title">Programming Fundamentals</h4>
+        <p class="service-item-text">
+          Strengthening problem-solving skills using Java, C, and data structures basics.
+        </p>
+      </div>
+    </li>
+
+  </ul>
+
+</section>
+
+        
+
+            
+        
+
+
+        
+
+
+        
+
+            
+
+          
+       
+
+          
+      </article>
+
+
+
+
+
+      
+    
+
+
+
+
+
+      
+
+          
+
+
+
+      
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
